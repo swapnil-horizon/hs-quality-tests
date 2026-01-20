@@ -1,0 +1,25 @@
+{
+  "name": "api-framework2",
+  "version": "1.2.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Suyash and swapnil",
+  "type": "commonjs",
+  "main": "index.js",
+"scripts": {
+  "test": "cucumber-js"
+}
+,
+  "dependencies": {
+    "@cucumber/cucumber": "^12.3.0",
+    "@playwright/test": "^1.57.0",
+    "cucumber-html-reporter": "^7.2.0",
+    "dotenv": "^17.2.3",
+    "playwright": "^1.57.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.9"
+  }
+}
