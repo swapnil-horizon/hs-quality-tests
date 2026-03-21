@@ -1,0 +1,18 @@
+{
+  "editor.links": true,
+  "files.associations": {
+    "*.feature": "cucumber"
+  },
+  "cucumber.features": [
+    "features/**/*.feature"
+  ],
+  "cucumber.glue": [
+    "tests/bdd/steps/**/*.ts",
+    "tests/bdd/support/**/*.ts"
+  ],
+  "cucumberautocomplete.steps": [
+    "tests/bdd/steps/**/*.ts"
+  ],
+  "cucumberautocomplete.syncfeatures": "features/**/*.feature",
+  "cucumberautocomplete.strictGherkinCompletion": true
+}
